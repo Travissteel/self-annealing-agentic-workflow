@@ -1,0 +1,68 @@
+# Dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment & Secrets - CRITICAL!
+.env
+# .env.*
+!.env.example
+credentials.json
+token.json
+*.pem
+*.key
+*_credentials.json
+*_service_account.json
+
+# Temporary files - Always safe to delete
+.tmp/
+!.tmp/.gitkeep
+*.log
+*.tmp
+
+# Test outputs
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node (if using any JS tools)
+node_modules/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local configs that shouldn't be shared
+*.local.json
+*.local.yaml

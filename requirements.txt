@@ -1,0 +1,50 @@
+# ===========================================
+# AGENTIC WORKSPACE DEPENDENCIES
+# ===========================================
+# Install with: pip install -r requirements.txt
+
+# Core utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+pydantic>=2.0.0
+
+# Async / Concurrency
+aiohttp>=3.9.0
+asyncio>=3.4.3
+
+# Data processing
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Apify (scraping)
+apify-client>=1.6.0
+
+# Google APIs
+google-api-python-client>=2.100.0
+google-auth>=2.23.0
+google-auth-oauthlib>=1.1.0
+
+# Airtable
+pyairtable>=2.1.0
+
+# Web automation (optional)
+playwright>=1.40.0
+selenium>=4.15.0
+
+# Data validation
+jsonschema>=4.20.0
+
+# Logging & monitoring
+loguru>=0.7.0
+
+# CLI tools
+click>=8.1.0
+rich>=13.0.0
+tqdm>=4.66.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# Type hints
+types-requests>=2.31.0
